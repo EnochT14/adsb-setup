@@ -1,0 +1,13 @@
+*.o
+*.deb
+*.ddeb
+*.changes
+*.buildinfo
+*.substvars
+debian/.debhelper/
+debian/beast-splitter/
+debian/*.log
+debian/*.debhelper
+__pycache__/
+*.pyc
+.DS_Store

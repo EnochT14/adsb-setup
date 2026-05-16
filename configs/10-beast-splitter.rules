@@ -1,0 +1,1 @@
+SUBSYSTEM=="tty", ATTRS{idVendor}=="10c4", ATTRS{idModel}=="ea70", SYMLINK+="beast", GROUP="dialout", MODE="0660"
